@@ -94,22 +94,58 @@ for kind,typ in [('film','movie'),('dizi','series')]:
     sources=[x['name'] for x in cfg['providers'] if x[kind]]
     write(kind+'-kaynaklar.json',sources)
     report[kind+'_saglayici']=len(sources)
-    videos=[]
-    # Only use a title and episode supplied by the catalog. No account data.
-    for x in list(titles.values())[:20]:
-        if local:break
+    if local or not titles:continue
+    statefile=out/(kind+'-tarama.json')
+    state=json.loads(statefile.read_text()) if statefile.exists() else {'next':0,'items':{},'episodes':{}}
+    items=list(titles.values())
+    start=time.monotonic()
+    errors=0
+    for _ in range(min(60,len(items))):
+        if time.monotonic()-start>310 or errors>=3:break
+        i=state['next']%len(items)
+        x=items[i]
+        key=x['id']
         params={'title':x['ad']}
-        if kind=='dizi':params.update(season=1,episode=1)
+        tag=''
         try:
+            if kind=='dizi':
+                if key not in state['episodes']:
+                    meta=json.loads(get('https://v3-cinemeta.strem.io/meta/series/'+key+'.json'))['meta']
+                    eps=sorted({(v['season'],v['episode']) for v in meta.get('videos',[]) if isinstance(v.get('season'),int) and isinstance(v.get('episode'),int) and v['season']>0 and v['episode']>0})
+                    if not eps:
+                        state['next']=i+1
+                        continue
+                    state['episodes'][key]={'list':eps,'pos':0}
+                ep=state['episodes'][key]
+                a,b=ep['list'][ep['pos']%len(ep['list'])]
+                params.update(season=a,episode=b)
+                tag=f' S{a:02d}E{b:02d}'
+            elif key.startswith('tmdb:'):
+                params.update(type='movie',tmdbId=key[5:],year=x['yil'])
+            else:params.update(type='movie')
             res=json.loads(get('https://api.cinetrack.site/api/catalog/sources?'+url.urlencode(params)))
-            for row in res.get('sources',[]):
+            rows=res.get('sources') or []
+            if not rows and key.startswith('tmdb:'):
+                time.sleep(1)
+                rows=json.loads(get('https://api.cinetrack.site/api/nuvio/stream?type=movie&tmdbId='+key[5:])).get('sources') or []
+            vids=[]
+            for row in rows:
                 u=row.get('url')
                 if allowed(u) and not url.urlparse(u).query and re.search(r'\.(?:mp4|m3u8|mkv)$',u,re.I):
-                    videos.append((x['ad']+(' S01E01' if kind=='dizi' else ''),row.get('sourceName') or kind,u))
+                    vids.append([x['ad']+tag,clean(row.get('sourceName') or kind),u])
+            state['items'][key+tag]=vids
+            if tag:ep['pos']+=1
+            errors=0
         except Exception as e:
-            if getattr(e,'code',0) in (401,403,429):break
-        time.sleep(1)
-    if videos:write(kind+'.m3u',playlist(videos))
-    report[kind+'_yeni_video']=len(videos)
+            code=getattr(e,'code',0)
+            report[kind+'_hata']=code or type(e).__name__
+            if code in (401,403,429):break
+            errors+=1
+        finally:time.sleep(1)
+        state['next']=i+1
+    write(statefile.name,state)
+    videos=playlist(row for group in state['items'].values() for row in group)
+    if '#EXTINF:' in videos or (out/(kind+'.m3u')).exists():write(kind+'.m3u',videos)
+    report[kind+'_video']=videos.count('#EXTINF:')
 write('durum.json',report)
 print(report)
