@@ -1,0 +1,670 @@
+{
+  "version": "1.2.92",
+  "providers": [
+    {
+      "id": "dizibal",
+      "name": "DiziBal",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "fullhdfilmizlesene",
+      "name": "FullHD",
+      "film": true,
+      "dizi": false
+    },
+    {
+      "id": "dizibox",
+      "name": "DiziBox",
+      "film": false,
+      "dizi": true
+    },
+    {
+      "id": "dizilla",
+      "name": "Dizilla",
+      "film": false,
+      "dizi": true
+    },
+    {
+      "id": "animecix",
+      "name": "AnimeCix",
+      "film": false,
+      "dizi": true
+    },
+    {
+      "id": "diziyou",
+      "name": "DiziYou",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "filmmodu",
+      "name": "FilmModu",
+      "film": true,
+      "dizi": false
+    },
+    {
+      "id": "dizimom",
+      "name": "DiziMom",
+      "film": false,
+      "dizi": true
+    },
+    {
+      "id": "dizipod",
+      "name": "DiziPod",
+      "film": false,
+      "dizi": true
+    },
+    {
+      "id": "jetfilmizle",
+      "name": "JetFilm",
+      "film": true,
+      "dizi": false
+    },
+    {
+      "id": "setfilmizle",
+      "name": "SetFilm",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "sinemetrik",
+      "name": "Sinemetrik",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "webteizle",
+      "name": "WebteIzle",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "sezonlukdizi",
+      "name": "SezonlukDizi",
+      "film": false,
+      "dizi": true
+    },
+    {
+      "id": "ddizi",
+      "name": "Ddizi",
+      "film": false,
+      "dizi": true
+    },
+    {
+      "id": "rectv",
+      "name": "RecTV+",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "dmax",
+      "name": "DMAX",
+      "film": false,
+      "dizi": true
+    },
+    {
+      "id": "tlctr",
+      "name": "TLC",
+      "film": false,
+      "dizi": true
+    },
+    {
+      "id": "atv",
+      "name": "ATV",
+      "film": false,
+      "dizi": true
+    },
+    {
+      "id": "kanald",
+      "name": "Kanal D",
+      "film": false,
+      "dizi": true
+    },
+    {
+      "id": "startv",
+      "name": "Star TV",
+      "film": false,
+      "dizi": true
+    },
+    {
+      "id": "nowtv",
+      "name": "NOW",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "tv2",
+      "name": "TV2",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "minikago",
+      "name": "MinikaGO",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "minikacocuk",
+      "name": "Minika Çocuk",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "kultfilmler",
+      "name": "KultFilmler",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "hdfilmdelisi",
+      "name": "HDFilmDelisi",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "liderfilmizle",
+      "name": "LiderFilm",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "anthology_plus",
+      "name": "Anthology+",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "ddizibox",
+      "name": "DDiziBox",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "dizibak",
+      "name": "DiziBak",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "trdiziizle",
+      "name": "TrDiziİzle",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "anthology_diziler",
+      "name": "Kanal Arşivi",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "youtube_dizifilm",
+      "name": "YouTube",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "sonanime",
+      "name": "SonAnime",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "diziwatch",
+      "name": "DiziWatch",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "superfilmizle",
+      "name": "SuperFilm",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "filmizyon",
+      "name": "FilmIzyon",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "dizi89",
+      "name": "Dizi89",
+      "film": false,
+      "dizi": true
+    },
+    {
+      "id": "movy",
+      "name": "Movy",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "movies123",
+      "name": "123Movies",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "framextv",
+      "name": "FrameX",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "vidrock",
+      "name": "VidRock",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "dizicehennemi",
+      "name": "DiziCehennemi",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "dizifilmizle",
+      "name": "DiziFilmIzle",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "filmizlehell",
+      "name": "FilmizleHell",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "inattvfilmler",
+      "name": "InatTV",
+      "film": true,
+      "dizi": false
+    },
+    {
+      "id": "dizist",
+      "name": "Dizist",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "diziroll",
+      "name": "DiziRoll",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "dizilab",
+      "name": "Dizilab",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "canlidizi",
+      "name": "CanliDizi",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "koreanturk",
+      "name": "KoreanTurk",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "dizican",
+      "name": "DiziCaN",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "webdramaturkey2",
+      "name": "WebDrama",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "roketdizi",
+      "name": "RoketDizi",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "animeler",
+      "name": "Animeler",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "animexe",
+      "name": "Animexe",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "onepacetr",
+      "name": "OnePaceTR",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "thugtv",
+      "name": "ThugTV",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "popwatch",
+      "name": "PopWatch",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "vidbolt",
+      "name": "VidBolt",
+      "film": true,
+      "dizi": true
+    },
+    {
+      "id": "filmgecesi",
+      "name": "Filmgecesi",
+      "film": true,
+      "dizi": true
+    }
+  ],
+  "feeds": {
+    "iptvorg": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+    "umut": "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/HEAD/kanallar.m3u",
+    "alpay": "https://raw.githubusercontent.com/alpayaydemir-ui/tv-kanal-listesi/HEAD/turkiye-ucretsiz.m3u",
+    "aegean": "https://raw.githubusercontent.com/AegeanWorks/TR-IPTV/HEAD/tr-merged.m3u",
+    "freetv": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkey.m3u8",
+    "demir": "https://raw.githubusercontent.com/Demirocak1/turkiye-tv-playlist/HEAD/public/turkiye-tv.m3u",
+    "mammadow": "https://raw.githubusercontent.com/mammadow/az-tr-iptv/HEAD/dist/playlist.m3u",
+    "hayat": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
+    "vavo": "https://api.cinetrack.site/api/vavo/channels"
+  },
+  "channels": [
+    {
+      "name": "BeIN Sport 1",
+      "logo": "https://images.seeklogo.com/logo-png/48/1/bein-sports-1-logo-png_seeklogo-481583.png",
+      "group": "BeINSports",
+      "url": "https://css.d6e3ess6e065r5.help//beyin1/tracks-v1a1/mono.m3u8",
+      "referer": "https://taraftarium24-246.top/",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+      "name": "BeIN Sport 2",
+      "logo": "https://seeklogo.com/images/B/bein-sports-2-logo-56F85DDE25-seeklogo.com.png",
+      "group": "BeINSports",
+      "url": "https://css.d6e3ess6e065r5.help//b2/tracks-v1a1/mono.m3u8",
+      "referer": "https://taraftarium24-246.top/",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+      "name": "BeIN Sport 3",
+      "logo": "https://seeklogo.com/images/B/bein-sports-3-logo-42227D7D66-seeklogo.com.png",
+      "group": "BeINSports",
+      "url": "https://css.d6e3ess6e065r5.help//b3/tracks-v1a1/mono.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "BeIN Sport 4",
+      "logo": "https://i.hizliresim.com/nmb701u.jpg",
+      "group": "BeINSports",
+      "url": "https://css.d6e3ess6e065r5.help//b4/tracks-v1a1/mono.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "BeIN Sport 5",
+      "logo": "https://i.hizliresim.com/p1vnt5w.jpg",
+      "group": "BeINSports",
+      "url": "https://css.d6e3ess6e065r5.help//b5/tracks-v1a1/mono.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "BeIN Sport MAX 1",
+      "logo": "https://i.hizliresim.com/k6ic0s7.jpg",
+      "group": "BeINSports",
+      "url": "https://css.d6e3ess6e065r5.help//bm1/tracks-v1a1/mono.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "BeIN Sport MAX 2",
+      "logo": "https://i.hizliresim.com/6hd9e27.jpg",
+      "group": "BeINSports",
+      "url": "https://css.d6e3ess6e065r5.help//bm2/tracks-v1a1/mono.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Tabii Spor",
+      "logo": "https://cms-tabii-public-image.tabii.com/int/w500/43023.jpeg",
+      "group": "TabiiSpor",
+      "url": "https://zeus324232.cfd/tabiispor/index.txt",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Tabii Spor 1",
+      "logo": "https://cms-tabii-public-image.tabii.com/int/w500/43005.jpeg",
+      "group": "TabiiSpor",
+      "url": "https://pz4qt7nw1mr9sh2vl5xk8jg3y.medya.trt.com.tr/master.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Tabii Spor 2",
+      "logo": "https://cms-tabii-public-image.tabii.com/int/w500/43008.jpeg",
+      "group": "TabiiSpor",
+      "url": "https://mR8bV4kL1nQ7sH9tW2xP5zJ6g.medya.trt.com.tr/master.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Tabii Spor 3",
+      "logo": "https://cms-tabii-public-image.tabii.com/int/w500/43011.jpeg",
+      "group": "TabiiSpor",
+      "url": "https://mR4vL7nQ2sH9tW5xP1zK3gJ8b.medya.trt.com.tr/master.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Tabii Spor 4",
+      "logo": "https://cms-tabii-public-image.tabii.com/int/w500/43014.jpeg",
+      "group": "TabiiSpor",
+      "url": "https://sH7tQ2nW5mR1vL9xP4zK3gJ8k.medya.trt.com.tr/master.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Tabii Spor 5",
+      "logo": "https://cms-tabii-public-image.tabii.com/int/w500/43017.jpeg",
+      "group": "TabiiSpor",
+      "url": "https://vL2nQ8sH4tW1mR7xP5zK9gJ3y.medya.trt.com.tr/master.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Tabii Spor 6",
+      "logo": "https://cms-tabii-public-image.tabii.com/int/w500/43020.jpeg",
+      "group": "TabiiSpor",
+      "url": "https://nW5mR1vL9xP4zK2sH7tQ3gJ6b.medya.trt.com.tr/master.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Tabii Spor 7",
+      "logo": "https://cms-rotf-api.tabii.com/r/int/w500/51612_0-0-1919-1080.jpeg",
+      "group": "TabiiSpor",
+      "url": "https://Pz2rT7nW1mR9sH4vL6xK3gJ5b.medya.trt.com.tr/master.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Tabii Spor 8",
+      "logo": "https://cms-rotf-api.tabii.com/r/int/w500/60594_0-73-1920-933.jpeg",
+      "group": "TabiiSpor",
+      "url": "https://vL9nQ2sH5tW1mR7xP4zK8gJ3k.medya.trt.com.tr/master.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "S Sport",
+      "logo": "https://i.hizliresim.com/azfgva3.png",
+      "group": "SSports",
+      "url": "https://css.d6e3ess6e065r5.help//ss/tracks-v1a1/mono.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "S Sport 2",
+      "logo": "https://i.hizliresim.com/bcnszq0.png",
+      "group": "SSports",
+      "url": "https://css.d6e3ess6e065r5.help//ss2/tracks-v1a1/mono.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Spor Smart 1",
+      "logo": "https://i.hizliresim.com/a8c6ywb.jpg",
+      "group": "SporSmart",
+      "url": "https://zeus324232.cfd/smart1/index.txt",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Spor Smart 2",
+      "logo": "https://i.hizliresim.com/a8c6ywb.jpg",
+      "group": "SporSmart",
+      "url": "https://zeus324232.cfd/smart2/index.txt",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Tivibu Spor",
+      "logo": "https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg",
+      "group": "TivibuSpor",
+      "url": "https://zeus324232.cfd/tivibu/index.txt",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Tivibu Spor 1",
+      "logo": "https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg",
+      "group": "TivibuSpor",
+      "url": "https://zeus324232.cfd/tivibu1/index.txt",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Tivibu Spor 2",
+      "logo": "https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg",
+      "group": "TivibuSpor",
+      "url": "https://zeus324232.cfd/tivibu2/index.txt",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Tivibu Spor 3",
+      "logo": "https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg",
+      "group": "TivibuSpor",
+      "url": "https://zeus324232.cfd/tivibu3/index.txt",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "TRT 1",
+      "logo": "https://cms-rotf-api.tabii.com/r/int/w500/23846_1-0-465-262.jpeg",
+      "group": "Diğerleri",
+      "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "TRT SPOR",
+      "logo": "https://cms-rotf-api.tabii.com/r/int/w500/40480_0-0-465-261.jpeg",
+      "group": "Diğerleri",
+      "url": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "TRT Spor Yıldız",
+      "logo": "https://cms-tabii-public-image.tabii.com/int/w500/23855_1-0-465-262.jpeg",
+      "group": "Diğerleri",
+      "url": "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "HT Spor",
+      "logo": "",
+      "group": "Diğerleri",
+      "url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web",
+      "referer": "https://www.htspor.com/",
+      "ua": ""
+    },
+    {
+      "name": "TJK TV",
+      "logo": "",
+      "group": "Diğerleri",
+      "url": "https://tjktv-live.tjk.org/tjktv/tjktv.m3u8",
+      "referer": "https://www.tjk.org/",
+      "ua": ""
+    },
+    {
+      "name": "TAY TV",
+      "logo": "",
+      "group": "Diğerleri",
+      "url": "https://tjktv-live.tjk.org/taytv/taytv.m3u8",
+      "referer": "https://www.tjk.org/",
+      "ua": ""
+    },
+    {
+      "name": "TV 8",
+      "logo": "https://www.campaigntr.com/wp-content/uploads/2014/09/tv8-logo.png",
+      "group": "Diğerleri",
+      "url": "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "TV 8.5",
+      "logo": "https://i.hizliresim.com/6bynxdm.jpg",
+      "group": "Diğerleri",
+      "url": "https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=bf58ab52-4865-4c81-b223-26b41009801e&ce=3",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Atv",
+      "logo": "https://i.hizliresim.com/sl35dyd.jpg",
+      "group": "Diğerleri",
+      "url": "https://zeus324232.cfd/xatv/index.txt",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "A Spor",
+      "logo": "https://bursasporxcom.teimg.com/crop/1280x720/bursasporx-com/uploads/2024/10/imaj-aspor.jpg",
+      "group": "Diğerleri",
+      "url": "https://zeus324232.cfd/xaspor/index.txt",
+      "referer": "",
+      "ua": ""
+    },
+    {
+      "name": "Show TV",
+      "logo": "https://mo.ciner.com.tr/video/2023/06/15/ver1726038663/8E1C90B3C04F89681637C4909149450C_640x360.jpg",
+      "group": "Diğerleri",
+      "url": "https://ciner.daioncdn.net/showtv/showtv.m3u8?app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&ce=3",
+      "referer": "",
+      "ua": ""
+    }
+  ]
+}
