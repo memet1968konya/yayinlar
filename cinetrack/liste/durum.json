@@ -12,9 +12,8 @@
  "tv_kayit": 648,
  "film_katalog": 450,
  "film_saglayici": 49,
- "film_hata": "TimeoutError",
- "film_video": 53,
+ "film_video": 91,
  "dizi_katalog": 50,
  "dizi_saglayici": 58,
- "dizi_video": 81
+ "dizi_video": 162
 }
