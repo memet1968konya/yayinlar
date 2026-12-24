@@ -13,8 +13,8 @@
  "film_katalog": 451,
  "film_saglayici": 49,
  "film_hata": "TimeoutError",
- "film_video": 208,
+ "film_video": 250,
  "dizi_katalog": 50,
  "dizi_saglayici": 58,
- "dizi_video": 399
+ "dizi_video": 478
 }
