@@ -68,7 +68,22 @@ with ThreadPoolExecutor(6) as pool:
     for k,rows in pool.map(remote,cfg['feeds'].items()):
         report[k]=len(rows)
         tv.extend(rows)
-live=playlist(tv)
+def numberone(rows):
+    primary = [
+        ('NR1 Aşk TV', 'https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8'),
+        ('NR1 Damar TV', 'https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8'),
+        ('NR1 Dance TV', 'https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8'),
+        ('NR1 TV HD', 'https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e17cd6360b_1/playlist.m3u8'),
+        ('Fashion One TV', 'https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8'),
+        ('NR1 Türk TV', 'https://number1.radyotvonline.net/hls/play/number1_turk_tv.m3u8'),
+    ]
+    for name,link in primary:
+        yield name,'Number One',link
+    for name,group,link in rows:
+        if re.fullmatch(r'(?:number ?(?:1|one)|nr1)(?: (?:ask|aşk|damar|dance|tv|fashion one|türk|hd))?(?: \(720p\))?',name or '',re.I):
+            continue
+        yield name,group,link
+live=playlist(numberone(tv))
 count=live.count('#EXTINF:')
 old=out/'tv.m3u'
 if not old.exists() or count>=old.read_text().count('#EXTINF:')*.8: write('tv.m3u',live)
