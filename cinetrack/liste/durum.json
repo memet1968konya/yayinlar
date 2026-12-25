@@ -1,20 +1,20 @@
 {
  "apk": 26,
  "iptvorg": 172,
- "umut": 445,
+ "umut": 447,
  "alpay": 159,
  "aegean": 237,
  "freetv": 16,
- "demir": 30,
+ "demir": 0,
  "mammadow": 121,
  "hayat": 647,
- "vavo": 0,
- "tv_kayit": 648,
+ "vavo": 222,
+ "tv_kayit": 857,
  "film_katalog": 451,
  "film_saglayici": 49,
  "film_hata": "TimeoutError",
- "film_video": 279,
+ "film_video": 283,
  "dizi_katalog": 50,
  "dizi_saglayici": 58,
- "dizi_video": 549
+ "dizi_video": 616
 }
