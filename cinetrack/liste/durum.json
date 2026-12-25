@@ -8,13 +8,14 @@
  "demir": 0,
  "mammadow": 121,
  "hayat": 647,
- "vavo": 222,
- "tv_kayit": 857,
+ "vavo": 0,
+ "tv_uyari": "Kaynak kaybı, eski liste korundu",
+ "tv_kayit": 853,
  "film_katalog": 451,
  "film_saglayici": 49,
  "film_hata": "TimeoutError",
  "film_video": 283,
  "dizi_katalog": 50,
  "dizi_saglayici": 58,
- "dizi_video": 616
+ "dizi_video": 681
 }
