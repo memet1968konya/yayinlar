@@ -748,7 +748,7 @@ https://ciner.daioncdn.net/haberturktv/haberturktv.m3u8?app=c98ab0b0-50cc-495b-b
 #EXTINF:-1 group-title="Sinema ve Eğlence",TRT 2
 https://tv-trt2.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 group-title="Sinema ve Eğlence",TV4
-https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_480p1250000kbps/index.m3u8
 #EXTINF:-1 group-title="Müzik",Kral Pop TV
 https://dygvideo.dygdigital.com/live/hls/kralpophd
 #EXTINF:-1 group-title="Müzik",Power TV
