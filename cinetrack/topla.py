@@ -83,7 +83,12 @@ def numberone(rows):
         if re.fullmatch(r'(?:number ?(?:1|one)|nr1)(?: (?:ask|aşk|damar|dance|tv|fashion one|türk|hd))?(?: \(720p\))?',name or '',re.I):
             continue
         yield name,group,link
-live=playlist(numberone(tv))
+from gledai import collect
+seed=base/'gledai-kaynak.m3u'
+bg,direct_count=collect(get,parse,seed.read_text() if seed.exists() else '',backup=False)
+report['gledai_direct']=direct_count
+report['gledai_total']=len(bg)
+live=playlist(numberone(tv+bg))
 count=live.count('#EXTINF:')
 old=out/'tv.m3u'
 if not old.exists() or count>=old.read_text().count('#EXTINF:')*.8: write('tv.m3u',live)
