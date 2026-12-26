@@ -103,7 +103,7 @@ def series_list():
         rows += [f'#EXTINF:-1 tvg-id="karakuyu-{path.stem}" group-title="Dizi",Karakuyu {season}. Sezon {episode}. Bölüm',
                  root + "karakuyu/" + path.name]
     if files:
-        (LIST.parent / "dizi.m3u").write_text("\n".join(rows) + "\n")
+        (LIST.parent / "karakuyu.m3u").write_text("\n".join(rows) + "\n")
 
 
 if __name__ == "__main__":
