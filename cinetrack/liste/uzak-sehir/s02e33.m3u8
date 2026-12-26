@@ -1,0 +1,10 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=2831745,NAME=1080p,RESOLUTION=1920x1080,CODECS="avc1.640028,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/3/tx/uzaksehir_33_bolum/uzaksehir_33_bolum.smil/hlssubplaylist-ovbnGvek_oacney7.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1711745,NAME=720p,RESOLUTION=1280x720,CODECS="avc1.64001f,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/3/tx/uzaksehir_33_bolum/uzaksehir_33_bolum.smil/hlssubplaylist-ovdnEmSf_oacney7.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1039745,NAME=480p,RESOLUTION=854x480,CODECS="avc1.4D401e,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/3/tx/uzaksehir_33_bolum/uzaksehir_33_bolum.smil/hlssubplaylist-ovenohwd_oacney7.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=815745,NAME=360p,RESOLUTION=640x360,CODECS="avc1.4D401e,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/3/tx/uzaksehir_33_bolum/uzaksehir_33_bolum.smil/hlssubplaylist-ovfn0f6c_oacney7.m3u8

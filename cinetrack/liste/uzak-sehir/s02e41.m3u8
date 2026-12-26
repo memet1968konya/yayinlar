@@ -1,0 +1,10 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=2831754,NAME=1080p,RESOLUTION=1920x1080,CODECS="avc1.640028,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/e/NC/us_41_bolum_antbantvers/us_41_bolum_antbantvers.smil/hlssubplaylist-ovbnGvek_oacnmy7.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1711754,NAME=720p,RESOLUTION=1280x720,CODECS="avc1.64001f,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/e/NC/us_41_bolum_antbantvers/us_41_bolum_antbantvers.smil/hlssubplaylist-ovdnEmSf_oacnmy7.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1039754,NAME=480p,RESOLUTION=854x480,CODECS="avc1.4D401e,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/e/NC/us_41_bolum_antbantvers/us_41_bolum_antbantvers.smil/hlssubplaylist-ovenohwd_oacnmy7.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=815754,NAME=360p,RESOLUTION=640x360,CODECS="avc1.4D401e,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/e/NC/us_41_bolum_antbantvers/us_41_bolum_antbantvers.smil/hlssubplaylist-ovfn0f6c_oacnmy7.m3u8
