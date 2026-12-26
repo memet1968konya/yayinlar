@@ -91,6 +91,21 @@ def resolve(PAGE):
 
 
 
+def series_list():
+    root = "https://raw.githubusercontent.com/memet1968konya/yayinlar/main/cinetrack/liste/"
+    rows = ["#EXTM3U"]
+    files = []
+    for path in (LIST.parent / "karakuyu").glob("s*e*.m3u8"):
+        m = re.fullmatch(r"s(\d+)e(\d+)", path.stem)
+        if m:
+            files.append((int(m[1]), int(m[2]), path))
+    for season, episode, path in sorted(files):
+        rows += [f'#EXTINF:-1 tvg-id="karakuyu-{path.stem}" group-title="Dizi",Karakuyu {season}. Sezon {episode}. Bölüm',
+                 root + "karakuyu/" + path.name]
+    if files:
+        (LIST.parent / "dizi.m3u").write_text("\n".join(rows) + "\n")
+
+
 if __name__ == "__main__":
     pages = discover()
     print("Bölüm sayfası", len(pages), flush=True)
@@ -105,3 +120,4 @@ if __name__ == "__main__":
     if not found:
         raise RuntimeError("Hiçbir bölüm doğrulanamadı")
     LIST.write_text(update(LIST.read_text(), found))
+    series_list()
