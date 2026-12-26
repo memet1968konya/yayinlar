@@ -4,7 +4,7 @@ import re
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import urlopen, Request
 from urllib.parse import urljoin
 
 OUT = Path(__file__).parent / 'liste'
@@ -15,7 +15,7 @@ SHOWS = {
 }
 SITE = 'https://www.kanald.com.tr'
 CDN = 'https://kanaldvod.duhnet.tv/'
-SAFE = re.compile(r'https://kanaldvod\.duhnet\.tv/[\w./=-]+\.m3u8')
+SAFE = re.compile(r'https://(?:kanaldvod\.duhnet\.tv/[\w./=-]+\.m3u8|(?:kanaldvod|cdn)\.duhnet\.tv/[\w./=-]+\.mp4)')
 
 
 def read(url):
@@ -55,11 +55,21 @@ def resolve(job):
     try:
         doc = html.unescape(read(page))
         if int(re.search(r'data-episode-number="(\d+)"',doc)[1]) != n:
-            raise ValueError('Episode mismatch')
+            # Some old cards have an incorrect player episode number.
+            # Only trust the fallback when the indexed URL and both titles agree.
+            if not (f'-{n}-bolum' in page and
+                    re.search(rf'<title>[^<]*?\b{n}\. Bölüm',doc) and
+                    re.search(rf'data-title="[^"]*?\b{n}\. Bölüm',doc)):
+                raise ValueError('Episode mismatch')
         source = re.search(r'"contentUrl"\s*:\s*"([^"]+)"',doc)[1]
-        url = urljoin(CDN,source)
+        url = urljoin(CDN,source).replace('http://kanaldvod.duhnet.tv/',CDN)
         if not SAFE.fullmatch(url):
             raise ValueError('Unexpected URL')
+        if url.endswith('.mp4'):
+            with urlopen(Request(url,headers={'Range':'bytes=0-63'}),timeout=30) as resp:
+                if resp.read(32)[4:8] != b'ftyp':
+                    raise ValueError('Missing MP4')
+            return n,url
         manifest = read(url)
         if not manifest.startswith('#EXTM3U') or '#EXT-X-STREAM-INF' not in manifest:
             raise ValueError('Missing video')
@@ -95,7 +105,9 @@ def refresh(slug):
     write(slug,saved,starts)
     print(slug,len(saved),'missing',sorted(set(range(1,max(cards)+1))-saved.keys()))
     if set(cards)-saved.keys():
-        raise ValueError('Incomplete archive')
+        print('::warning::',slug,'unavailable:',sorted(set(cards)-saved.keys()))
+    if not saved or (jobs and len(jobs) > 3 and all(n not in saved for n,_ in jobs)):
+        raise ValueError('No valid URLs')
 
 
 if __name__=='__main__':
