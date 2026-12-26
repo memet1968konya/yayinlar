@@ -91,6 +91,10 @@ bg,direct_count=collect(get,parse,seed.read_text() if seed.exists() else '',
 report['gledai_direct']=direct_count
 report['gledai_total']=len(bg)
 live=playlist(numberone(tv+bg))
+from karakuyu import META, merge
+if old.exists() and META in old.read_text().splitlines():
+    previous = old.read_text().splitlines()
+    live = merge(live, previous[previous.index(META)+1])
 count=live.count('#EXTINF:')
 if not old.exists() or count>=old.read_text().count('#EXTINF:')*.8: write('tv.m3u',live)
 else: report['tv_uyari']='Kaynak kaybı, eski liste korundu'
