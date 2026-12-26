@@ -1,0 +1,10 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=2831736,NAME=1080p,RESOLUTION=1920x1080,CODECS="avc1.640028,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/V/qm/daha17_9_bolum/daha17_9_bolum.smil/hlssubplaylist-ovbnGvek_oacnWx7.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1711736,NAME=720p,RESOLUTION=1280x720,CODECS="avc1.64001f,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/V/qm/daha17_9_bolum/daha17_9_bolum.smil/hlssubplaylist-ovdnEmSf_oacnWx7.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1039736,NAME=480p,RESOLUTION=854x480,CODECS="avc1.4D401e,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/V/qm/daha17_9_bolum/daha17_9_bolum.smil/hlssubplaylist-ovenohwd_oacnWx7.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=815736,NAME=360p,RESOLUTION=640x360,CODECS="avc1.4D401e,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/V/qm/daha17_9_bolum/daha17_9_bolum.smil/hlssubplaylist-ovfn0f6c_oacnWx7.m3u8

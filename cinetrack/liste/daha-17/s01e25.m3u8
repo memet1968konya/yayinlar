@@ -1,0 +1,10 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=2831718,NAME=1080p,RESOLUTION=1920x1080,CODECS="avc1.640028,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/V/Bd/daha17_bolum_25/daha17_bolum_25.smil/hlssubplaylist-ovbnGvek_oacnGx7.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1711718,NAME=720p,RESOLUTION=1280x720,CODECS="avc1.64001f,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/V/Bd/daha17_bolum_25/daha17_bolum_25.smil/hlssubplaylist-ovdnEmSf_oacnGx7.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1039718,NAME=480p,RESOLUTION=854x480,CODECS="avc1.4D401e,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/V/Bd/daha17_bolum_25/daha17_bolum_25.smil/hlssubplaylist-ovenohwd_oacnGx7.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=815718,NAME=360p,RESOLUTION=640x360,CODECS="avc1.4D401e,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/V/Bd/daha17_bolum_25/daha17_bolum_25.smil/hlssubplaylist-ovfn0f6c_oacnGx7.m3u8
