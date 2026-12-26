@@ -1777,3 +1777,5 @@ https://cdn.bulgariatv.workers.dev/discovery.m3u8
 https://cdn.bulgariatv.workers.dev/ng.m3u8
 #EXTINF:-1 tvg-id="karakuyu-s01e01" group-title="Kanal D Dizileri",Karakuyu 1. Bölüm
 https://kanaldvod.duhnet.tv/hls/l/ex/karakuyu_bolum_1/karakuyu_bolum_1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="karakuyu-s01e02" group-title="Kanal D Dizileri",Karakuyu 2. Bölüm
+https://kanaldvod.duhnet.tv/hls/p/ob/karakuyu_2blm_rev/karakuyu_2blm_rev.smil/playlist.m3u8
