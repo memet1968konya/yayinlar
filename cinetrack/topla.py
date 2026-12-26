@@ -85,12 +85,13 @@ def numberone(rows):
         yield name,group,link
 from gledai import collect
 seed=base/'gledai-kaynak.m3u'
-bg,direct_count=collect(get,parse,seed.read_text() if seed.exists() else '',backup=False)
+old=out/'tv.m3u'
+bg,direct_count=collect(get,parse,seed.read_text() if seed.exists() else '',
+                        backup=True,previous=old.read_text() if old.exists() else '')
 report['gledai_direct']=direct_count
 report['gledai_total']=len(bg)
 live=playlist(numberone(tv+bg))
 count=live.count('#EXTINF:')
-old=out/'tv.m3u'
 if not old.exists() or count>=old.read_text().count('#EXTINF:')*.8: write('tv.m3u',live)
 else: report['tv_uyari']='Kaynak kaybı, eski liste korundu'
 report['tv_kayit']=old.read_text().count('#EXTINF:')

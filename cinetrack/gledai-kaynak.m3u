@@ -1,0 +1,115 @@
+#EXTM3U
+#EXTINF:-1 group-title="Gledai TV",Diema Sport
+https://cdn.bulgariatv.workers.dev/diemasport.m3u8
+#EXTINF:-1 group-title="Gledai TV",Diema Sport 2
+https://cdn.bulgariatv.workers.dev/diemasport2.m3u8
+#EXTINF:-1 group-title="Gledai TV",Diema Sport 3
+https://cdn.bulgariatv.workers.dev/diemasport3.m3u8
+#EXTINF:-1 group-title="Gledai TV",Max Sport 1
+https://cdn.bulgariatv.workers.dev/maxsport1.m3u8
+#EXTINF:-1 group-title="Gledai TV",Max Sport 2
+https://cdn.bulgariatv.workers.dev/maxsport2.m3u8
+#EXTINF:-1 group-title="Gledai TV",Max Sport 3
+https://cdn.bulgariatv.workers.dev/maxsport3.m3u8
+#EXTINF:-1 group-title="Gledai TV",Max Sport 4
+https://cdn.bulgariatv.workers.dev/maxsport4.m3u8
+#EXTINF:-1 group-title="Gledai TV",Nova Sport
+https://cdn.bulgariatv.workers.dev/novasport.m3u8
+#EXTINF:-1 group-title="Gledai TV",Ring Bg
+https://cdn.bulgariatv.workers.dev/test1.m3u8
+#EXTINF:-1 group-title="Gledai TV",Fox Tv
+https://cdn.bulgariatv.workers.dev/foxtv.m3u8
+#EXTINF:-1 group-title="Gledai TV",ATV
+https://cdn.bulgariatv.workers.dev/atv.m3u8
+#EXTINF:-1 group-title="Gledai TV",Star TV
+https://cdn.bulgariatv.workers.dev/startv.m3u8
+#EXTINF:-1 group-title="Gledai TV",Kanal D
+https://cdn.bulgariatv.workers.dev/kanald.m3u8
+#EXTINF:-1 group-title="Gledai TV",TRT 1
+https://cdn.bulgariatv.workers.dev/trt1.m3u8
+#EXTINF:-1 group-title="Gledai TV",Show Tv
+https://cdn.bulgariatv.workers.dev/showtv.m3u8
+#EXTINF:-1 group-title="Gledai TV",Planeta Folk
+https://cdn.bulgariatv.workers.dev/planetafolk.m3u8
+#EXTINF:-1 group-title="Gledai TV",City Tv
+https://cdn.bulgariatv.workers.dev/citytv.m3u8
+#EXTINF:-1 group-title="Gledai TV",Planeta HD
+https://cdn.bulgariatv.workers.dev/planetahd.m3u8
+#EXTINF:-1 group-title="Gledai TV",Fen Tv
+https://cdn.bulgariatv.workers.dev/fantv.m3u8
+#EXTINF:-1 group-title="Gledai TV",Balkanika Tv
+https://cdn.bulgariatv.workers.dev/balkanika.m3u8
+#EXTINF:-1 group-title="Gledai TV",The Voice
+https://cdn.bulgariatv.workers.dev/thevoice.m3u8
+#EXTINF:-1 group-title="Gledai TV",AMC
+https://cdn.bulgariatv.workers.dev/amc.m3u8
+#EXTINF:-1 group-title="Gledai TV",Epic Drama
+https://cdn.bulgariatv.workers.dev/epic_drama.m3u8
+#EXTINF:-1 group-title="Gledai TV",FilmBox Plus
+https://cdn.bulgariatv.workers.dev/filmboxplus.m3u8
+#EXTINF:-1 group-title="Gledai TV",FilmBox Extra
+https://cdn.bulgariatv.workers.dev/filmboxextra.m3u8
+#EXTINF:-1 group-title="Gledai TV",Movie Star
+https://cdn.bulgariatv.workers.dev/moviestar.m3u8
+#EXTINF:-1 group-title="Gledai TV",AXN White
+https://cdn.bulgariatv.workers.dev/axnwhite.m3u8
+#EXTINF:-1 group-title="Gledai TV",AXN Black
+https://cdn.bulgariatv.workers.dev/axnblack.m3u8
+#EXTINF:-1 group-title="Gledai TV",Axn
+https://cdn.bulgariatv.workers.dev/axn.m3u8
+#EXTINF:-1 group-title="Gledai TV",Fox Crime
+https://cdn.bulgariatv.workers.dev/foxcrime.m3u8
+#EXTINF:-1 group-title="Gledai TV",Fox Life
+https://cdn.bulgariatv.workers.dev/foxlife.m3u8
+#EXTINF:-1 group-title="Gledai TV",BTV Comedy
+https://cdn.bulgariatv.workers.dev/btvcomedy.m3u8
+#EXTINF:-1 group-title="Gledai TV",BTV Cinema
+https://cdn.bulgariatv.workers.dev/btvcinema.m3u8
+#EXTINF:-1 group-title="Gledai TV",Diema Family
+https://cdn.bulgariatv.workers.dev/diemaf.m3u8
+#EXTINF:-1 group-title="Gledai TV",Kino Nova
+https://cdn.bulgariatv.workers.dev/kinonova.m3u8
+#EXTINF:-1 group-title="Gledai TV",Nick JR
+https://cdn.bulgariatv.workers.dev/nickjr.m3u8
+#EXTINF:-1 group-title="Gledai TV",Nicktoons
+https://cdn.bulgariatv.workers.dev/nicktoon.m3u8
+#EXTINF:-1 group-title="Gledai TV",Nickelodeon
+https://cdn.bulgariatv.workers.dev/nickelodeon.m3u8
+#EXTINF:-1 group-title="Gledai TV",Disney Channel
+https://cdn.bulgariatv.workers.dev/disney.m3u8
+#EXTINF:-1 group-title="Gledai TV",Cartoon Network
+https://cdn.bulgariatv.workers.dev/cartoon.m3u8
+#EXTINF:-1 group-title="Gledai TV",BNT 3
+https://cdn.bulgariatv.workers.dev/bnthd.m3u8
+#EXTINF:-1 group-title="Gledai TV",BNT 1
+https://cdn.bulgariatv.workers.dev/bnt.m3u8
+#EXTINF:-1 group-title="Gledai TV",BNT 2
+https://cdn.bulgariatv.workers.dev/bnt2.m3u8
+#EXTINF:-1 group-title="Gledai TV",Nova TV
+https://cdn.bulgariatv.workers.dev/nova.m3u8
+#EXTINF:-1 group-title="Gledai TV",BTV
+https://cdn.bulgariatv.workers.dev/btv.m3u8
+#EXTINF:-1 group-title="Gledai TV",DocuBox
+https://cdn.bulgariatv.workers.dev/docubox.m3u8
+#EXTINF:-1 group-title="Gledai TV",Discovery Science
+https://cdn.bulgariatv.workers.dev/discoveryscience.m3u8
+#EXTINF:-1 group-title="Gledai TV",TLC
+https://cdn.bulgariatv.workers.dev/tlc.m3u8
+#EXTINF:-1 group-title="Gledai TV",Viasat History
+https://cdn.bulgariatv.workers.dev/viasathistory.m3u8
+#EXTINF:-1 group-title="Gledai TV",Viasat Nature
+https://cdn.bulgariatv.workers.dev/viasatnature.m3u8
+#EXTINF:-1 group-title="Gledai TV",Travel Tv
+https://cdn.bulgariatv.workers.dev/travel.m3u8
+#EXTINF:-1 group-title="Gledai TV",Viasat Explore
+https://cdn.bulgariatv.workers.dev/viasatexplorer.m3u8
+#EXTINF:-1 group-title="Gledai TV",Nat Geo Wild
+https://cdn.bulgariatv.workers.dev/natgeowild.m3u8
+#EXTINF:-1 group-title="Gledai TV",Animal Planet
+https://cdn.bulgariatv.workers.dev/animalplanet.m3u8
+#EXTINF:-1 group-title="Gledai TV",History Channel
+https://cdn.bulgariatv.workers.dev/history.m3u8
+#EXTINF:-1 group-title="Gledai TV",Discovery Channel
+https://cdn.bulgariatv.workers.dev/discovery.m3u8
+#EXTINF:-1 group-title="Gledai TV",National Geographic
+https://cdn.bulgariatv.workers.dev/ng.m3u8

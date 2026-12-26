@@ -27,7 +27,7 @@ class Links(HTMLParser):
 def name(s):
     return re.sub(r'[^a-z0-9а-я]','',s.lower())
 
-def collect(get,parse,seed,backup=False):
+def collect(get,parse,seed,backup=False,previous=""):
     def read(u):
         try:return get(u)
         except Exception:return ''
@@ -61,15 +61,26 @@ def collect(get,parse,seed,backup=False):
     n=len(found)
     if backup:
         allowed={u:t for t,g,u in parse(seed) if g==GROUP and u.startswith(MIRROR)}
-        feed=read(MIRROR+'Gledai.m3u')
-        def check(u):
-            return u,read(u).lstrip().startswith('#EXTM3U')
-        listed={u for t,g,u in parse(feed) if u in allowed}
-        if listed:
-            with ThreadPoolExecutor(4) as pool:
-                valid={u for u,ok in pool.map(check,listed) if ok}
-            if len(valid)>=len(allowed)*.8:
-                allowed={u:t for u,t in allowed.items() if u in valid}
+        # Keep the last published set if the mirror is broadly unreachable.
+        old={u for t,g,u in parse(previous) if g==GROUP and u in allowed}
+        def valid(u):
+            new=u not in old
+            for _ in range(3):
+                if not u.startswith(MIRROR):return False
+                body=read(u).strip()
+                if not body.startswith('#EXTM3U'):return False
+                if new and 'CODECS=' in body and not re.search(r'mp4a|ac-3|opus|AUDIO=',body,re.I):
+                    return False
+                if '#EXTINF:' in body:
+                    return any(x and not x.startswith('#') for x in body.splitlines())
+                links=[x for x in body.splitlines() if x and not x.startswith('#')]
+                if not links:return False
+                u=urljoin(u,links[0])
+            return False
+        with ThreadPoolExecutor(5) as pool:
+            good={u for u,ok in zip(allowed,pool.map(valid,allowed)) if ok}
+        if len(good)<len(old)*.8:
+            good.update(old)
         for u,t in allowed.items():
-            found.setdefault(name(t),(t,GROUP,u))
+            if u in good:found.setdefault(name(t),(t,GROUP,u))
     return list(found.values()),n
