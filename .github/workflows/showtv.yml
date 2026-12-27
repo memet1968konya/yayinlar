@@ -1,0 +1,31 @@
+name: Show TV dizi arşivi
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/showtv.yml','cinetrack/showtv.py']
+  schedule:
+    - cron: '12,42 * * * *'
+permissions:
+  contents: write
+concurrency: showtv-katalog
+jobs:
+  tarama:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 cinetrack/showtv.py
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- cinetrack/liste/showtv.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Show TV dizi bağlantılarını güncelle"
+          gh auth setup-git
+          git pull --rebase origin main
+          git push origin HEAD:main
