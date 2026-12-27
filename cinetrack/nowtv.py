@@ -68,6 +68,11 @@ def scan(p,key):
         break
     if found:
         item['ep'].update(found)
+        # A persistent previous-episode link appears outside the season selector.
+        high=1
+        for num in sorted(item['ep'],key=int):
+            high=max(high,item['ep'][num])
+            item['ep'][num]=high
         item['name']=name
         db[key]=item
         print(key,len(item['ep']),flush=True)
