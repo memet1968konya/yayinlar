@@ -1,0 +1,33 @@
+name: NOW ve FOX dizi arşivi
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/nowtv.yml','cinetrack/nowtv.py']
+  schedule:
+    - cron: '28 */6 * * *'
+permissions:
+  contents: write
+concurrency: nowtv-katalog
+jobs:
+  tarama:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 -m pip install playwright==1.51.0
+      - run: python3 cinetrack/nowtv.py
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- cinetrack/liste/nowtv.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "NOW ve FOX dizi bağlantılarını güncelle"
+          gh auth setup-git
+          git pull --rebase origin main
+          git push origin HEAD:main
+
