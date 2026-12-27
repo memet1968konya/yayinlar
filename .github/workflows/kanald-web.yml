@@ -1,0 +1,61 @@
+name: Kanal D ek izleme bağlantıları
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/kanald-web.yml']
+  schedule:
+    - cron: '21 3 * * *'
+permissions:
+  contents: write
+concurrency: kanald-web
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 -m pip install --quiet yt-dlp
+      - shell: python
+        run: |
+          import json, re, subprocess, sys
+          from pathlib import Path
+          out=Path('cinetrack/liste/kanald-web.json')
+          data={"arka-sokaklar":{"182":"A-pKIYk3Vz0","632":"Q-cC0FM024A"},"yargi":{"1":"MUGFThIN9l4","95":"OBAqAzn5Z4E"},"bir-litre-gozyasi":{"14":"oUmtmIvSx-w"},"hayat-sarkisi":{"1":"QEAyM846Tng","57":"ukQzHhrwrTE"}}
+          if out.exists():
+              for k,v in json.loads(out.read_text()).items():
+                  if k in data:data[k].update(v)
+          def match(title,name):
+              clean=title.lower().replace('i\u0307','i').replace('ı','i')
+              return re.fullmatch(r'(?:#yeniden\s+)?'+name+r'\s*\|?\s*(\d+)\s*\.?\s*bölüm(?:\s*[-|()]?\s*(?:final|sezon finali|full hd|4k|'+name+r')\)?)*\s*',clean)
+          for slug,author,name,limit in [
+              ('yargi','UCN5uB_vZCRnlTQIeHgjeMug','yargi',95),
+              ('hayat-sarkisi','UC5vnjCVQWyos1pmKTd36i-w','hayat şarkisi',57),
+              ('bir-litre-gozyasi','UCSGUvkt-aWDz3Kbu0JUZxZA','bir litre gözyaşi',15)]:
+              try:
+                  p=subprocess.run([sys.executable,'-m','yt_dlp','--ignore-config','--flat-playlist','--skip-download','--dump-json','--playlist-end','6000','--retries','1','https://www.youtube.com/channel/'+author+'/videos'],stdout=subprocess.PIPE,text=True,timeout=300)
+                  if p.returncode: print('::warning::Incomplete scan',slug)
+                  for line in p.stdout.splitlines():
+                      item=json.loads(line)
+                      m=match(item.get('title') or '',name)
+                      if not m or not 1<=int(m[1])<=limit or (item.get('duration') or 0)<3600:continue
+                      if item.get('channel_id') not in [None,author]:continue
+                      if re.fullmatch('[a-zA-Z0-9_-]{11}',item.get('id','')):data[slug].setdefault(str(int(m[1])),item['id'])
+              except Exception as e: print('::warning::',slug,type(e).__name__)
+              missing=[i for i in range(1,limit+1) if str(i) not in data[slug]]
+              print(slug,len(data[slug]),'missing:',missing)
+          out.write_text(json.dumps(data,sort_keys=True,indent=2)+'\n')
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file=cinetrack/liste/kanald-web.json
+          git add -- "$file"
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Kanal D ek izleme bağlantılarını güncelle"
+          gh auth setup-git
+          git pull --rebase origin main
+          git push origin HEAD:main
