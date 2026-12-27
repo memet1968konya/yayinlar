@@ -1,0 +1,27 @@
+name: Kanal D dizi kataloğu
+on:
+  workflow_dispatch:
+  push:
+    paths: ['cinetrack/kanal_d.py', '.github/workflows/kanal-d.yml']
+  schedule:
+    - cron: '4,34 * * * *'
+permissions:
+  contents: write
+concurrency: kanal-d-katalog
+jobs:
+  tarama:
+    runs-on: ubuntu-latest
+    timeout-minutes: 27
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 cinetrack/kanal_d.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- cinetrack/liste/kanald.json cinetrack/liste/esref-ruya.m3u cinetrack/liste/zalim-istanbul.m3u
+          git diff --cached --quiet && exit 0
+          git commit -m "Kanal D kataloğunu ve bölüm bağlantılarını güncelle"
+          git pull --rebase origin main
+          git push origin HEAD:main
