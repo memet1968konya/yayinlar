@@ -42,13 +42,29 @@ def cards(doc):
 
 def episodes(slug,title,old):
     base='/'+slug+'/bolumler'
-    doc=read(base)
-    if not re.search('rel="canonical" href="[^"]*/bolumler',doc):return old
+    try:doc=read(base)
+    except Exception:
+        if old and old[1]:raise
+        doc=''
     last=max([1]+list(map(int,re.findall(r'href="\?page=(\d+)',doc))))
     pages={}
     for i in range(1,last+1):
         block=doc if i==1 else read(base+f'?page={i}&orderby=StartDate desc,EpisodeNumber desc')
-        for n,path in cards(block):pages.setdefault(n,path)
+        for n,path in cards(block):
+            if path.startswith('/'+slug+'/'):pages.setdefault(n,path)
+    if not pages or len(pages)<max(pages):
+        for suffix in ('?orderby=EpisodeNumber%20asc','?orderby=StartDate%20asc,EpisodeNumber%20asc'):
+            try:
+                first=read(base+suffix)
+                total=max([1]+list(map(int,re.findall(r'href="\?page=(\d+)',first))))
+                for i in range(1,min(30,total)+1):
+                    block=first if i==1 else read(base+suffix+f'&page={i}')
+                    for n,path in cards(block):
+                        if path.startswith('/'+slug+'/') and '/bolum' in path:pages.setdefault(n,path)
+                if pages and len(pages)==max(pages):break
+            except Exception as e:print('::warning::',slug,type(e).__name__)
+        if not pages:print('::warning::',slug,'No full episodes found')
+        else:print(slug,'gaps',sorted(set(range(1,max(pages)+1))-pages.keys()))
     if not pages:return old
     starts=set(PRIORITY.get(slug,[1]))
     count=max([1]+list(map(int,re.findall('seasonCount=(\\d+)',doc))))
@@ -108,7 +124,7 @@ def run():
     if not names:raise RuntimeError('No titles')
     slot=int(datetime.now(timezone.utc).timestamp()//1800)%48
     jobs=[slug for i,slug in enumerate(names) if slug not in LEGACY and
-          (i<17 or i%48==slot or slug not in data or not data[slug][1])]
+          (i<17 or i%48==slot or (slug in data and len(data[slug][1])<max(map(int,data[slug][1]),default=0) and i%6==slot%6) or slug not in data or not data[slug][1])]
     def job(slug):
         try:return slug,episodes(slug,names[slug],data.get(slug))
         except Exception as e:
