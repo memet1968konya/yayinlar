@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=2831727,NAME=1080p,RESOLUTION=1920x1080,CODECS="avc1.640028,mp4a.40.2"
+https://kanaldvod.duhnet.tv/hls/L/QB/doy31_blmoyun/doy31_blmoyun.smil/hlssubplaylist-ovbnGvek_oacnOx7.m3u8
