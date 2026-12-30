@@ -8,15 +8,15 @@
  "demir": 0,
  "mammadow": 121,
  "hayat": 647,
- "vavo": 225,
+ "vavo": 211,
  "gledai_direct": 0,
- "gledai_total": 42,
- "tv_kayit": 901,
+ "gledai_total": 43,
+ "tv_kayit": 889,
  "film_katalog": 465,
  "film_saglayici": 49,
  "film_hata": "TimeoutError",
  "film_video": 283,
  "dizi_katalog": 60,
  "dizi_saglayici": 58,
- "dizi_video": 1393
+ "dizi_video": 1451
 }
