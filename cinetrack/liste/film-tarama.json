@@ -1,5 +1,5 @@
 {
- "next": 421,
+ "next": 16,
  "items": {
   "tmdb:152601": [],
   "tmdb:355066": [],
@@ -2110,7 +2110,44 @@
   "tt0087182": [],
   "tt0120737": [],
   "tt34374553": [],
-  "tt36408401": []
+  "tt36408401": [],
+  "tt32558705": [],
+  "tt38773219": [],
+  "tt31450459": [
+   [
+    "Digger",
+    "Rec TV",
+    "https://load.mariuannastluisborglacine.autos/hls/9/cdn920/dG9GkgP1rACkKFTjfQApR8tIOvicZDwToKoS3dbD.mp4/index.m3u8"
+   ]
+  ],
+  "tt38686316": [],
+  "tt0241527": [],
+  "tt32261958": [],
+  "tt7131622": [],
+  "tt0085334": [],
+  "tt0105695": [],
+  "tt38058097": [],
+  "tt0047673": [],
+  "tt14849194": [
+   [
+    "The Holdovers",
+    "Rec TV",
+    "https://load.mariuannastluisborglacine.autos/hls/9/cdn911/m/TheHoldovers2023.mp4/index.m3u8"
+   ]
+  ],
+  "tt5040012": [
+   [
+    "Nosferatu",
+    "MK",
+    "https://p.playturka.space/videos/eoBCSlh/master.m3u8"
+   ],
+   [
+    "Nosferatu",
+    "Rec TV",
+    "https://load.mariuannastluisborglacine.autos/hls/7/cdn21/rSzqR7HCGtwCJQXUIHmFfzZfyPb7kJKNTy2opJMU.mp4/index.m3u8"
+   ]
+  ],
+  "tt2283362": []
  },
  "episodes": {}
 }
