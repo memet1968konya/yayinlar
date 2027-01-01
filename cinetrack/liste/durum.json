@@ -1,6 +1,6 @@
 {
  "apk": 26,
- "iptvorg": 171,
+ "iptvorg": 172,
  "umut": 444,
  "alpay": 162,
  "aegean": 237,
@@ -8,15 +8,14 @@
  "demir": 0,
  "mammadow": 120,
  "hayat": 647,
- "vavo": 239,
+ "vavo": 224,
  "gledai_direct": 0,
  "gledai_total": 43,
- "tv_kayit": 917,
+ "tv_kayit": 904,
  "film_katalog": 465,
  "film_saglayici": 49,
- "film_hata": "TimeoutError",
  "film_video": 287,
  "dizi_katalog": 60,
  "dizi_saglayici": 58,
- "dizi_video": 1617
+ "dizi_video": 1669
 }
