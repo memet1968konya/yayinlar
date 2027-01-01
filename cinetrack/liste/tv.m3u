@@ -385,8 +385,6 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.
 https://live.yoltv.com/hls/stream.m3u8
 #EXTINF:-1 group-title="Undefined",Zarok TV (720p)
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:-1 group-title="Çocuk",Cartoon Network
-http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 group-title="Çocuk",TRT EBA İlkokul
 https://tv-e-okul00.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="Çocuk",TRT EBA Lise
@@ -453,6 +451,8 @@ http://65.108.239.207/sinema/index.m3u8
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
 #EXTINF:-1 group-title="Kültür & Dini",Al QURAN KAREEM - KABE CANLI
 https://al-ekhbaria-prod-dub.shahid.net/out/v1/9885cab0a3ec4008b53bae57a27ca76b/index.m3u8
+#EXTINF:-1 group-title="Kültür & Dini",Meltem TV
+https://vhxyrsly.rocketcdn.com/meltemtv/chunklist.m3u8
 #EXTINF:-1 group-title="Kültür & Dini",MUKABELE TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist.m3u8
 #EXTINF:-1 group-title="Kültür & Dini",Semerkand TV
@@ -511,8 +511,6 @@ https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/chunks.m3u8
 https://edge1.socialsmart.tv/linetv/bant1/chunks.m3u8
 #EXTINF:-1 group-title="Yerel",Malatya Vuslat TV
 https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8
-#EXTINF:-1 group-title="Yerel",Mercan TV
-https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/chunks.m3u8
 #EXTINF:-1 group-title="Yerel",METROPOL TV
 https://edge1.socialsmart.tv/metropoltv/smil/metropoltv/bant1/chunks.m3u8?app=supersatforum
 #EXTINF:-1 group-title="Yerel",Muğla Türk TV
@@ -567,6 +565,8 @@ https://tytturk-live.ercdn.net/tytturk/tytturk_1080p.m3u8
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="Turkey",NOW (720p)
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+#EXTINF:-1 group-title="Turkey",Cartoon Network (Turkiye)
+http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 group-title="Turkey",TV 4 (1080p)
 https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
 #EXTINF:-1 group-title="Turkey",TV8.5
@@ -744,7 +744,7 @@ http://185.32.44.154/medeniyyet/index.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Mədəniyyət TV (Ehtiyat)
 https://str.yodacdn.net/medeniyyettele/index.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Baku TV
-https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+https://rtmp.baku.tv/hls/bakutv.m3u8
 #EXTINF:-1 group-title="Azərbaycan",APA TV
 http://stream.apa.tv/apastream/index.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Kanal S
@@ -765,6 +765,8 @@ https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
 https://stream.ftv.az/live/ftv.m3u8
 #EXTINF:-1 group-title="Azərbaycan",GunAZ TV
 https://tv.gunaz.tv/hls/live.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Music Azerbaijan
+https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Now Music AZ
 https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Shirvan TV
@@ -781,8 +783,6 @@ https://nl.livekadeh.com/hls2/vilayet.m3u8
 https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Azstar TV
 https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
-#EXTINF:-1 group-title="Azərbaycan",Music Azerbaijan
-https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Ses TV
 http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
 #EXTINF:-1 group-title="Azərbaycan",KN Music TV
@@ -943,6 +943,8 @@ https://baskentaudiovideo.xyz/ULUSALApp/streams/mUE22idl26lA1683879097431.m3u8
 https://live.artidijitalmedya.com/artidijital_kanalz/kanalz/playlist.m3u8
 #EXTINF:-1 group-title="TV",KAY TV
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv1/playlist.m3u8
+#EXTINF:-1 group-title="TV",MERCAN TV
+https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/chunks.m3u8
 #EXTINF:-1 group-title="TV",TARIM TV
 https://content.tvkur.com/l/c7e1da7mm25p552d9u9g/index-1080p.m3u8
 #EXTINF:-1 group-title="TV",TRAKYA TÜRK TV
@@ -1085,8 +1087,6 @@ https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 https://yayin.slowkaradeniztv.com:3390/multi_web/play.m3u8
 #EXTINF:-1 group-title="TV",HT SPOR
 https://ciner-live.ercdn.net/htSPOR/htSPOR.m3u8
-#EXTINF:-1 group-title="TV",MELTEM TV
-https://vhxyrsly.rocketcdn.com/meltemtv/chunklist.m3u8
 #EXTINF:-1 group-title="TV",TiViTURK
 https://stream.tiviturk.de/live/tiviturk.m3u8
 #EXTINF:-1 group-title="TV",DiYANET TV
@@ -1333,8 +1333,6 @@ https://xbyte.lxi.be/vavo.php?ID=1451950581
 https://xbyte.lxi.be/vavo.php?ID=1335130209
 #EXTINF:-1 group-title="TÜRK BELGESEL",ANIMAL PLANET
 https://xbyte.lxi.be/vavo.php?ID=2110161355
-#EXTINF:-1 group-title="TÜRK BELGESEL",ANIMAL PLANET HD
-https://xbyte.lxi.be/vavo.php?ID=3913298991
 #EXTINF:-1 group-title="TÜRK ULUSAL",ATV
 https://xbyte.lxi.be/vavo.php?ID=455930425
 #EXTINF:-1 group-title="TÜRK ULUSAL",ATV
@@ -1427,46 +1425,64 @@ https://xbyte.lxi.be/vavo.php?ID=1187648481
 https://xbyte.lxi.be/vavo.php?ID=2269432865
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEMAXIMUM YERLI 5 ʜᴅ
 https://xbyte.lxi.be/vavo.php?ID=1878066786
+#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE AKS YON 4
+https://xbyte.lxi.be/vavo.php?ID=325208253
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE AKS YON 5
 https://xbyte.lxi.be/vavo.php?ID=771907853
-#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE AKS YON 7
-https://xbyte.lxi.be/vavo.php?ID=1422013037
+#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE AKS YON 6
+https://xbyte.lxi.be/vavo.php?ID=1772231645
+#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE B L MKURGU 1
+https://xbyte.lxi.be/vavo.php?ID=759608989
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE B L MKURGU 2
 https://xbyte.lxi.be/vavo.php?ID=1793510477
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE B L MKURGU 3
 https://xbyte.lxi.be/vavo.php?ID=1468458493
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE B L MKURGU 4
 https://xbyte.lxi.be/vavo.php?ID=3852876269
-#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE B L MKURGU 5
-https://xbyte.lxi.be/vavo.php?ID=3636858973
+#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE FANTASY 1
+https://xbyte.lxi.be/vavo.php?ID=1215554455
+#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE FANTASY 2
+https://xbyte.lxi.be/vavo.php?ID=265525575
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE FANTASY 3
 https://xbyte.lxi.be/vavo.php?ID=850637047
+#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE FANTASY 4
+https://xbyte.lxi.be/vavo.php?ID=2157145319
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE FANTASY 5
 https://xbyte.lxi.be/vavo.php?ID=3186836823
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE FANTASY 7
 https://xbyte.lxi.be/vavo.php?ID=3342014007
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE FANTASY 8
 https://xbyte.lxi.be/vavo.php?ID=1164149222
-#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE KORKU 1
-https://xbyte.lxi.be/vavo.php?ID=1801246833
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE KORKU 2
 https://xbyte.lxi.be/vavo.php?ID=754754209
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE KORKU 3
 https://xbyte.lxi.be/vavo.php?ID=295471889
+#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE KORKU 4
+https://xbyte.lxi.be/vavo.php?ID=2747029249
+#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE KORKU 5
+https://xbyte.lxi.be/vavo.php?ID=2665250481
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE KORKU 6
 https://xbyte.lxi.be/vavo.php?ID=3648783457
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE KORKU 7
 https://xbyte.lxi.be/vavo.php?ID=3827051985
-#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE KORKU 8
-https://xbyte.lxi.be/vavo.php?ID=1716304384
+#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE MARVEL 1
+https://xbyte.lxi.be/vavo.php?ID=2799833516
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE MARVEL 2
 https://xbyte.lxi.be/vavo.php?ID=3779226492
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE MARVEL 3
 https://xbyte.lxi.be/vavo.php?ID=3693232844
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE MARVEL 5
 https://xbyte.lxi.be/vavo.php?ID=1398978412
+#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE V ZYON 1
+https://xbyte.lxi.be/vavo.php?ID=2147717986
 #EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE V ZYON 2
 https://xbyte.lxi.be/vavo.php?ID=3349408178
+#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE V ZYON 3
+https://xbyte.lxi.be/vavo.php?ID=4207132674
+#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE V ZYON 4
+https://xbyte.lxi.be/vavo.php?ID=1222843410
+#EXTINF:-1 group-title="TÜRK SINEMA",CINEVERSE V ZYON 5
+https://xbyte.lxi.be/vavo.php?ID=1971533218
 #EXTINF:-1 group-title="ÇOCUK",COCUK 1 HD
 https://xbyte.lxi.be/vavo.php?ID=204606561
 #EXTINF:-1 group-title="ÇOCUK",COCUK 2 HD
@@ -1475,6 +1491,8 @@ https://xbyte.lxi.be/vavo.php?ID=2193427330
 https://xbyte.lxi.be/vavo.php?ID=1310133020
 #EXTINF:-1 group-title="ÇOCUK",ÇOCUK SMART
 https://xbyte.lxi.be/vavo.php?ID=1884291733
+#EXTINF:-1 group-title="ÇOCUK",DA VINC KIDS HD
+https://xbyte.lxi.be/vavo.php?ID=3983067532
 #EXTINF:-1 group-title="ÇOCUK",DA VINCI
 https://xbyte.lxi.be/vavo.php?ID=2205765331
 #EXTINF:-1 group-title="ÇOCUK",DA VINCI LEARNING
@@ -1497,8 +1515,6 @@ https://xbyte.lxi.be/vavo.php?ID=3698852323
 https://xbyte.lxi.be/vavo.php?ID=2818684271
 #EXTINF:-1 group-title="TÜRK BELGESEL",DISCOVERY WORLD
 https://xbyte.lxi.be/vavo.php?ID=3624002307
-#EXTINF:-1 group-title="ÇOCUK",DISNEY CHANNEL
-https://xbyte.lxi.be/vavo.php?ID=1161899432
 #EXTINF:-1 group-title="ÇOCUK",DISNEY CHANNEL HD
 https://xbyte.lxi.be/vavo.php?ID=3578544716
 #EXTINF:-1 group-title="ÇOCUK",DISNEY JR
@@ -1507,6 +1523,8 @@ https://xbyte.lxi.be/vavo.php?ID=3963678097
 https://xbyte.lxi.be/vavo.php?ID=4108765291
 #EXTINF:-1 group-title="ÇOCUK",DISNEY JR HD
 https://xbyte.lxi.be/vavo.php?ID=1772892321
+#EXTINF:-1 group-title="ÇOCUK",DISNEY XD HD
+https://xbyte.lxi.be/vavo.php?ID=3422853680
 #EXTINF:-1 group-title="TÜRK SINEMA",DIZI SMART MAX
 https://xbyte.lxi.be/vavo.php?ID=4079530614
 #EXTINF:-1 group-title="TÜRK SINEMA",DIZI SMART PREMIUM
@@ -1589,6 +1607,8 @@ https://xbyte.lxi.be/vavo.php?ID=3830353405
 https://xbyte.lxi.be/vavo.php?ID=1194009782
 #EXTINF:-1 group-title="TÜRK SINEMA",MOVIE SMART TURK
 https://xbyte.lxi.be/vavo.php?ID=353384054
+#EXTINF:-1 group-title="TÜRK SINEMA",MOVIESMART CLASSIC
+https://xbyte.lxi.be/vavo.php?ID=1337239933
 #EXTINF:-1 group-title="TÜRK SINEMA",MOVIESMART FEST
 https://xbyte.lxi.be/vavo.php?ID=2904422908
 #EXTINF:-1 group-title="TÜRK SINEMA",MOVIESMART TURK
@@ -1631,8 +1651,6 @@ https://xbyte.lxi.be/vavo.php?ID=1170183149
 https://xbyte.lxi.be/vavo.php?ID=2769713183
 #EXTINF:-1 group-title="TÜRK ULUSAL",NOW TV
 https://xbyte.lxi.be/vavo.php?ID=1619828782
-#EXTINF:-1 group-title="TÜRK SINEMA",SALON 3 SINEMAX
-https://xbyte.lxi.be/vavo.php?ID=915717266
 #EXTINF:-1 group-title="TÜRK SINEMA",SHOWMAX
 https://xbyte.lxi.be/vavo.php?ID=1197572527
 #EXTINF:-1 group-title="TÜRK SINEMA",SINEMA 1001
@@ -1649,14 +1667,10 @@ https://xbyte.lxi.be/vavo.php?ID=1293127897
 https://xbyte.lxi.be/vavo.php?ID=179563017
 #EXTINF:-1 group-title="TÜRK SINEMA",SINEMA KOMEDI
 https://xbyte.lxi.be/vavo.php?ID=257449668
-#EXTINF:-1 group-title="TÜRK SINEMA",SINEMA TV
-https://xbyte.lxi.be/vavo.php?ID=1617719941
-#EXTINF:-1 group-title="TÜRK SINEMA",SINEMAX COMEDI
-https://xbyte.lxi.be/vavo.php?ID=846127862
+#EXTINF:-1 group-title="TÜRK SINEMA",SINEMA YERLI 1
+https://xbyte.lxi.be/vavo.php?ID=2484805699
 #EXTINF:-1 group-title="TÜRK SINEMA",SINEMAX DRAMA
 https://xbyte.lxi.be/vavo.php?ID=2789249461
-#EXTINF:-1 group-title="TÜRK SINEMA",SINEMAX FAMILY
-https://xbyte.lxi.be/vavo.php?ID=1469484475
 #EXTINF:-1 group-title="TÜRK SINEMA",SINEMAX TURK
 https://xbyte.lxi.be/vavo.php?ID=4201568953
 #EXTINF:-1 group-title="ÇOCUK",SMART COCUK
